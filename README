@@ -1,32 +1,85 @@
-# Adatkezelési tájékoztató – Euro 6X6 Calculator
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adatkezelési tájékoztató – Euro 6X6 Calculator</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      color: #1c2430;
+      background: #f5f7fb;
+      margin: 0;
+      padding: 24px 16px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    }
+    h1 { font-size: 1.6rem; margin-top: 0; color: #0f3d91; }
+    h2 { font-size: 1.15rem; margin-top: 24px; color: #0f3d91; }
+    .meta { color: #5b6778; font-size: 0.92rem; margin-bottom: 18px; }
+    .summary {
+      background: #eaf7ee;
+      border: 1px solid #bfe6cb;
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-weight: 500;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Adatkezelési tájékoztató</h1>
+    <p class="meta">
+      <strong>Euro 6X6 Calculator</strong> (Euro 6X6 Taxi Kaposvár)<br>
+      Csomagnév: <code>hu.euro6x6taxi.calculator</code> • Verzió: 1.2.2 • Utolsó frissítés: 2026.
+    </p>
 
-**Alkalmazás:** Euro 6X6 Calculator (Euro 6X6 Taxi Kaposvár)  
-**Csomagnév:** `hu.euro6x6taxi.calculator`  
-**Verzió:** 1.2.2  
+    <div class="summary">
+      Az alkalmazás nem gyűjt és nem tárol személyes adatot. A helymeghatározás (GPS) teljesen opcionális, kizárólag gombnyomásra fut a cím kitöltéséhez, háttérkövetés nélkül.
+    </div>
 
-> Az alkalmazás nem gyűjt és nem tárol személyes adatot. A helymeghatározás (GPS) teljesen opcionális, kizárólag gombnyomásra fut a cím kitöltéséhez, háttérkövetés nélkül.
+    <h2>1. Személyes adatok gyűjtése</h2>
+    <p>Az Euro 6X6 Calculator viteldíj-kalkulátor nem gyűjt, nem tárol külső szerveren és nem továbbít saját szerverre semmilyen személyes adatot.</p>
+    <ul>
+      <li>Nem kér regisztrációt, bejelentkezést, nevet, e-mail címet, telefonszámot vagy fizetési adatot.</li>
+      <li>A kalkulátorba beírt indulási és érkezési helyszínek, valamint a várakozási idő kizárólag a készülék memóriájában, a díjszámítás idejére kerülnek feldolgozásra.</li>
+    </ul>
 
-## 1. Személyes adatok gyűjtése
-Az Euro 6X6 Calculator viteldíj-kalkulátor nem gyűjt, nem tárol külső szerveren és nem továbbít saját szerverre semmilyen személyes adatot.
-- Nem kér regisztrációt, bejelentkezést, nevet, e-mail címet, telefonszámot vagy fizetési adatot.
-- A kalkulátorba beírt indulási és érkezési helyszínek, valamint a várakozási idő kizárólag a készülék memóriájában, a díjszámítás idejére kerülnek feldolgozásra.
+    <h2>2. Engedélyek és opcionális GPS helymeghatározás</h2>
+    <p>A viteldíj-számítás, a teljes kaposvári és vidéki árlista, valamint a zónahatár- és irányváltás-felismerés internetkapcsolat és helymeghatározás nélkül, teljesen offline is működik.</p>
+    <ul>
+      <li>A helymeghatározási engedély (<code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>) teljesen opcionális: az alkalmazás csak akkor kéri el, ha a felhasználó megnyomja a GPS gombot egy címmező automatikus kitöltéséhez.</li>
+      <li>A lekérdezett GPS-koordináták ideiglenesen, kizárólag az aktuális utcanév, házszám-szakasz vagy település meghatározására szolgálnak a készülék beépített Android Geocoder szolgáltatásán keresztül; a helyadatokat az alkalmazás nem menti el, nem naplózza és nem küldi saját szerverre.</li>
+      <li>Háttérben történő helykövetés (background location) nincs. Az engedély a telefon beállításaiban bármikor visszavonható – az alkalmazás kézi címválasztással továbbra is teljes értékűen használható.</li>
+      <li>Az alkalmazás nem fér hozzá kamerához, mikrofonhoz, névjegyzékhez vagy a készülék fájljaihoz.</li>
+    </ul>
 
-## 2. Engedélyek és opcionális GPS helymeghatározás
-A viteldíj-számítás, a teljes kaposvári és vidéki árlista, valamint a zónahatár- és irányváltás-felismerés internetkapcsolat és helymeghatározás nélkül, teljesen offline is működik.
-- A helymeghatározási engedély (`ACCESS_FINE_LOCATION` / `ACCESS_COARSE_LOCATION`) teljesen opcionális: az alkalmazás csak akkor kéri el, ha a felhasználó megnyomja a GPS gombot egy címmező automatikus kitöltéséhez.
-- A lekérdezett GPS-koordináták ideiglenesen, kizárólag az aktuális utcanév, házszám-szakasz vagy település meghatározására szolgálnak a készülék beépített Android Geocoder szolgáltatásán keresztül; a helyadatokat az alkalmazás nem menti el, nem naplózza és nem küldi saját szerverre.
-- Háttérben történő helykövetés (background location) nincs. Az engedély a telefon beállításaiban bármikor visszavonható – az alkalmazás kézi címválasztással továbbra is teljes értékűen használható.
-- Az alkalmazás nem fér hozzá kamerához, mikrofonhoz, névjegyzékhez vagy a készülék fájljaihoz.
+    <h2>3. Készüléken tárolt adatok</h2>
+    <p>Az alkalmazás kizárólag a választott megjelenési témát (nappali vagy éjszakai mód), valamint a gyorsgombok sorrendjéhez szükséges, gyakran választott helynevek használati számát menti el a készülék belső tárhelyén (Android SharedPreferences).</p>
+    <ul>
+      <li>Ezek az adatok kizárólag a telefonon maradnak, más alkalmazások nem férnek hozzájuk és nem kerülnek továbbításra.</li>
+      <li>A gyakori helyek a menüből bármikor alaphelyzetbe állíthatók, az alkalmazás eltávolításával pedig minden helyi adat véglegesen törlődik.</li>
+    </ul>
 
-## 3. Készüléken tárolt adatok
-Az alkalmazás kizárólag a választott megjelenési témát (nappali vagy éjszakai mód), valamint a gyorsgombok sorrendjéhez szükséges, gyakran választott helynevek használati számát menti el a készülék belső tárhelyén (Android SharedPreferences).
-- Ezek az adatok kizárólag a telefonon maradnak, más alkalmazások nem férnek hozzájuk és nem kerülnek továbbításra.
-- A gyakori helyek a menüből bármikor alaphelyzetbe állíthatók, az alkalmazás eltávolításával pedig minden helyi adat véglegesen törlődik.
+    <h2>4. Harmadik felek, hirdetések és analitika</h2>
+    <ul>
+      <li>Az alkalmazás nem jelenít meg hirdetéseket.</li>
+      <li>Nem tartalmaz külső analitikai, reklám-, hibajelentő vagy nyomkövető (tracking) modulokat.</li>
+      <li>Felhasználói adatokat nem értékesít és nem ad át harmadik fél részére; kizárólag a GPS gomb megnyomásakor veszi igénybe az Android rendszer beépített címfeloldó (Geocoder) szolgáltatását a koordináták utcanévvé alakításához.</li>
+    </ul>
 
-## 4. Harmadik felek, hirdetések és analitika
-- Az alkalmazás nem jelenít meg hirdetéseket.
-- Nem tartalmaz külső analitikai, reklám-, hibajelentő vagy nyomkövető (tracking) modulokat.
-- Felhasználói adatokat nem értékesít és nem ad át harmadik fél részére; kizárólag a GPS gomb megnyomásakor veszi igénybe az Android rendszer beépített címfeloldó (Geocoder) szolgáltatását a koordináták utcanévvé alakításához.
-
-## 5. Gyermekek adatainak védelme és módosítások
-Mivel az alkalmazás nem gyűjt személyes adatokat, 13 év alatti gyermekekről sem gyűjt vagy kezel adatot. Amennyiben a jövőben bármilyen adatkezeléssel járó funkció kerülne bevezetésre, a tájékoztató előzetesen frissítésre kerül az alkalmazásban és ezen az oldalon is.
+    <h2>5. Gyermekek adatainak védelme és módosítások</h2>
+    <p>Mivel az alkalmazás nem gyűjt személyes adatokat, 13 év alatti gyermekekről sem gyűjt vagy kezel adatot. Amennyiben a jövőben bármilyen adatkezeléssel járó funkció kerülne bevezetésre, a tájékoztató előzetesen frissítésre kerül az alkalmazásban és ezen az oldalon is.</p>
+  </main>
+</body>
+</html>
